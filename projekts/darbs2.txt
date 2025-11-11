@@ -1,0 +1,1 @@
+Es ikdienā veidojot mājaslapas WordPress vidē, programmēju dažādas funkcijas, kuras jāiestrādā mājaslapās. Tās ir nelielas funkcijas, kā papildinājumi, kurus ir reizēm vieglāk izveidot nekā instalēt spraudņus.
